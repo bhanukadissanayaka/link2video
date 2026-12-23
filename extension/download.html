@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Link2Video</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><div class="logo">↧</div><div><h1>Link2Video</h1><p>Your videos. On your computer.</p></div><span class="badge">LOCAL</span></header>
+<section id="setup" hidden aria-labelledby="setup-title">
+<span class="badge">ONE-TIME WINDOWS SETUP</span>
+<h2 id="setup-title">Set up your downloader</h2>
+<p>Link2Video needs a free Windows helper to download and combine video or audio on your computer. Install it once, then use this extension for your downloads.</p>
+<ol><li><strong>Download the helper.</strong> On the release page, choose the <code>Link2Video-Windows-Helper</code> ZIP under Assets.</li><li><strong>Extract the ZIP.</strong> Right-click the downloaded ZIP and choose Extract All.</li><li><strong>Run SETUP.cmd.</strong> Open the extracted folder and double-click SETUP.cmd. Internet is needed to install Python, FFmpeg, Deno and downloader dependencies when required. Wait for “Setup complete”. The Store edition connects automatically; no ID to copy.</li><li><strong>Check the connection.</strong> Return here and press Check connection. If needed, close and reopen Edge first.</li></ol>
+<a class="button-link" href="https://github.com/bhanukadissanayaka/link2video/releases/latest" target="_blank" rel="noopener noreferrer">Download Windows Helper</a>
+<button id="setup-check" class="secondary">Check connection</button>
+<details><summary>Need help?</summary><p>If setup reports an error, keep its window open and copy the error. If Windows blocks the downloaded file, review the publisher and source before deciding whether to run it. On a managed computer, ask your administrator if installation is restricted.</p><p>Only Windows is supported. Installing this extension alone does not install the helper.</p><p id="dev-help" hidden></p></details>
+</section>
+<section id="update" hidden aria-labelledby="update-title">
+<h2 id="update-title">Update your Windows helper</h2>
+<p>Your helper is older than this extension. Downloads still work, but 480p, 1440p, 4K and live speed need the new one. Download the ZIP, extract it, close Edge and run SETUP.cmd.</p>
+<a class="button-link" href="https://github.com/bhanukadissanayaka/link2video/releases/latest" target="_blank" rel="noopener noreferrer">Get the new helper</a>
+</section>
+<section><div id="connection" role="status">Connecting to your helper…</div><button id="reconnect" class="secondary">Check connection</button>
+<h2>Save a video</h2><p class="muted">YouTube · Instagram · TikTok · Facebook</p>
+<label for="url">Video link</label><input id="url" type="url" placeholder="https://…" autocomplete="off">
+<div class="options"><div><label for="mode">Download as</label><select id="mode"><option value="video">Video</option><option value="audio">MP3 audio · 192 kbps</option></select></div><div><label for="quality">Preferred quality</label><select id="quality"><option value="480" data-new>480p · smallest file</option><option value="720" selected>720p · smaller file</option><option value="1080">1080p · higher quality</option><option value="1440" data-new>1440p · large file</option><option value="2160" data-new>4K · very large file</option></select></div></div>
+<p class="muted">If the preferred quality is unavailable, an available source quality is used. Portrait video quality uses its shorter side.</p>
+<button id="download" disabled>Download to computer</button><button id="cancel" class="secondary" hidden>Cancel download</button>
+<div id="status" role="status" aria-live="polite">Keep this tab open while downloading.</div><div id="panel" hidden>
+<div id="title"></div>
+<div class="meter"><progress id="progress" max="100" value="0" aria-label="Download progress"></progress><strong id="percent">0%</strong></div>
+<dl><div><dt>Speed</dt><dd id="speed">–</dd></div><div><dt>Downloaded</dt><dd id="size">–</dd></div><div><dt>Time left</dt><dd id="eta">–</dd></div></dl>
+</div><pre id="detail"></pre>
+<button id="folder" class="secondary" disabled>Open download folder</button><p id="destination" class="muted"></p></section>
+<section id="history" hidden aria-labelledby="history-title"><div class="row"><h2 id="history-title">Recent downloads</h2><button id="clear" class="secondary">Clear list</button></div><p class="muted">This list is kept only in this browser. Clearing it does not delete your files.</p><ul id="items"></ul></section>
+<footer>Public videos you own or have permission to save. Private, DRM-protected or platform-blocked content may be unavailable. No browser cookies are read.</footer></main><script src="download.js"></script></body></html>
