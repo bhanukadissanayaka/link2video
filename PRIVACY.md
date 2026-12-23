@@ -1,6 +1,6 @@
 # Link2Video Local Downloader Privacy Policy
 
-Last updated: 3 October 2026
+Last updated: 23 December 2026
 
 This policy covers the Link2Video Microsoft Edge extension and its separately installed Windows helper. For privacy questions, contact the publisher through the support contact on the extension's Microsoft Edge Add-ons listing.
 
@@ -12,7 +12,7 @@ The extension sends the selected URL and download settings to the helper on your
 
 ## Local storage and display
 
-Downloaded media and associated file metadata are stored on your computer. Temporary working files are used during downloads. The helper stores local configuration, including the permitted extension ID, download location, and dependency paths. The extension displays the download location, progress, results, and error details. The selected URL is also included in the local extension page's URL to prefill the form.
+Downloaded media and associated file metadata are stored on your computer. Temporary working files are used during downloads. The helper stores local configuration, including the permitted extension ID, download location, and dependency paths. The extension keeps your last quality and format choice and a list of up to 20 recent downloads (title, video link, file location, format and time) in your browser on this computer. This list is not sent to the publisher. The extension displays the download location, progress, results, and error details. The selected URL is also included in the local extension page's URL to prefill the form.
 
 ## Developer collection and sharing
 
@@ -20,11 +20,11 @@ Link2Video contains no developer analytics, advertising, or tracking service. Th
 
 ## Installation and updates
 
-Helper setup and dependency updates can contact software distribution services, including the Python package index and Windows package sources, to download required components. Those services receive normal network request information and apply their own policies.
+Helper setup and dependency updates, including an automatic downloader update check about once a day when you download or after a download fails, can contact software distribution services, including the Python package index and Windows package sources, to download required components. Those services receive normal network request information and apply their own policies.
 
 ## Your choices
 
-You control which link is downloaded and can cancel an active download. Delete downloaded files through Windows File Explorer. Uninstalling the extension removes the browser component; uninstall the helper separately using its uninstall command. Downloaded files remain until you delete them. Do not share download links containing information you do not intend the source platform to receive.
+You control which link is downloaded and can cancel an active download. Use Clear list to remove the recent downloads list; your files are kept. Delete downloaded files through Windows File Explorer. Uninstalling the extension removes the browser component; uninstall the helper separately using its uninstall command. Downloaded files remain until you delete them. Do not share download links containing information you do not intend the source platform to receive.
 
 ## Support and policy changes
 
